@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertidor de Divisas - AGC / LEVN402</title>
+    <link rel="stylesheet" href="css/miStyle.css">
+</head>
+
+<body>
+    <header>
+        <h1>Convertidor de Divisas</h1>
+        <p>Selecciona las monedas para la conversión</p>
+    </header>
+
+    <main class="container">
+        <section class="formulario">
+            <form id="forma">
+                <label for="monto">Cantidad a Convertir: </label>
+                <input type="number" id="monto" placeholder="Ejem: 100" required>
+                
+                <label for="monedaOrigen">Moneda Origen: </label>
+                <select id="monedaOrigen" required>
+                    <option value="USD">🇺🇸 Dólar Americano (USD)</option>
+                    <option value="EUR">🇪u Euro (EUR)</option>
+                    <option value="MXN" selected>🇲🇽 Peso Mexicano (MXN)</option>
+                    <option value="CAD">🇨🇦 Dólar Canadiense (CAD)</option>
+                </select>
+
+                <label for="monedaDestino">Moneda Destino: </label>
+                <select id="monedaDestino" required>
+                    <option value="USD" selected>🇺🇸 Dólar Americano (USD)</option>
+                    <option value="EUR">🇪🇺 Euro (EUR)</option>
+                    <option value="MXN">🇲🇽 Peso Mexicano (MXN)</option>
+                    <option value="CAD">🇨🇦 Dólar Canadiense (CAD)</option>
+                </select>
+
+                <input type="submit" value="Convertir">
+            </form>
+        </section>
+        <section class="resultado">
+            <h2>Resultado</h2>
+            <p id="resumen"></p>
+        </section>
+    </main>
+
+    <script src="js/myScript.js"></script>
+</body>
+
+</html>
